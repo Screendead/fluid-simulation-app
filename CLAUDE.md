@@ -21,7 +21,7 @@ The oracle is real-time performance and efficiency on the reference device
 > retaining easy-to-read code.
 
 State, in one line: M0, the toolchain slice, is in progress. Read
-`HANDOFF.md` for the live state and the next task.
+`HANDOFF.md` when the task needs the live state or the next task.
 
 ## 3. Repository map
 
